@@ -1,0 +1,7 @@
+{
+  "secret": "REPLACE_WITH_64_HEX_CHAR_RANDOM_SECRET_OR_DELETE_FILE_TO_AUTO_GENERATE",
+  "lastPadIp": "",
+  "padPort": 4403,
+  "usbLoopbackPort": 4402,
+  "portalPort": 4405
+}
